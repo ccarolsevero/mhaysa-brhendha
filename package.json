@@ -1,0 +1,14 @@
+{
+  "name": "mhaysabrhendha",
+  "version": "1.0.0",
+  "description": "Landing page — Mhaysa Brhendha | Psicóloga Clínica",
+  "main": "script.js",
+  "scripts": {
+    "sync:instagram": "node scripts/sync-instagram.mjs"
+  },
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "playwright": "^1.62.1"
+  }
+}
